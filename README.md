@@ -18,7 +18,7 @@ https://github.com/denisnoskov78/DoorMeasurementApp-releases/releases/latest/dow
 
 - `latest.json` — подписанный манифест версии;
 - `latest.json.sig` — подпись манифеста;
-- `DoorMeasurementApp-1.1.3.msi` — self-contained установщик Windows x64;
+- `DoorMeasurementApp-1.1.4.msi` — self-contained установщик Windows x64;
 - `SHA256SUMS.txt` — контрольная сумма MSI для ручной проверки.
 
 Установщик можно запустить и вручную — скачайте MSI из нужного Release. Данные
@@ -28,10 +28,10 @@ https://github.com/denisnoskov78/DoorMeasurementApp-releases/releases/latest/dow
 ## Проверка скачанного MSI
 
 ```powershell
-Get-FileHash .\DoorMeasurementApp-1.1.3.msi -Algorithm SHA256
+Get-FileHash .\DoorMeasurementApp-1.1.4.msi -Algorithm SHA256
 ```
 
 Результат должен совпасть со строкой в `SHA256SUMS.txt` и полем `sha256` в
 `latest.json`.
 
-Обновления 1.1.0–1.1.3 подробно описаны в закрытом репозитории проекта.
+Обновления 1.1.0–1.1.4 подробно описаны в закрытом репозитории проекта.
